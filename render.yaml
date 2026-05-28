@@ -1,0 +1,44 @@
+# Exported from Render on 2026-05-28T01:05:09Z
+version: "1"
+services:
+- type: web
+  name: n8n_prueba_3
+  runtime: image
+  image:
+    url: docker.io/n8nio/n8n:latest
+  plan: free
+  envVars:
+  - key: EXTERNAL_HOOK_FILES
+    sync: false
+  - key: N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS
+    sync: false
+  - key: NODE_FUNCTION_ALLOW_EXTERNAL
+    sync: false
+  - key: N8N_RUNNERS_ENABLED
+    sync: false
+  - key: WEBHOOK_URL
+    sync: false
+  - key: TZ
+    sync: false
+  - key: N8N_ENCRYPTION_KEY
+    sync: false
+  - key: GENERIC_TIMEZONE
+    sync: false
+  - key: DB_TYPE
+    sync: false
+  - key: DB_POSTGRESDB_USER
+    sync: false
+  - key: DB_POSTGRESDB_SSL_REJECT_UNAUTHORIZED
+    sync: false
+  - key: DB_POSTGRESDB_SCHEMA
+    sync: false
+  - key: DB_POSTGRESDB_PORT
+    sync: false
+  - key: DB_POSTGRESDB_PASSWORD
+    sync: false
+  - key: DB_POSTGRESDB_HOST
+    sync: false
+  - key: DB_POSTGRESDB_DATABASE
+    sync: false
+  region: oregon
+  autoDeployTrigger: commit
